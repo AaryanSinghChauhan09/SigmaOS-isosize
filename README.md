@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-isosize
+# SigmaOS-isosize
 
 `isosize` — show the length of an ISO-9660 filesystem image.
 Faithful port of util-linux `disk-utils/isosize.c` (v2.41.3) to Rust.
