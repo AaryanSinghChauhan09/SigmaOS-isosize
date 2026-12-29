@@ -1,4 +1,4 @@
-# AGENTS.md — isosize
+# AGENTS.md — SigmaOS-isosize
 
 ## Build & Test
 

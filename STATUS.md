@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-isosize
+# STATUS — SigmaOS-SigmaOS-isosize
 
 - **State**: implemented, oracle-verified (util-linux 2.41.3).
 - **Differential**: 73/73 invocations byte-identical (stdout+stderr+rc)
