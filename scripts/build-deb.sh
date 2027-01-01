@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: isosize — show length of ISO-9660 filesystem images (util-linux port)
- SigmaOS component: isosize — show length of ISO-9660 filesystem images (util-linux port)
+ SigmaOS component: SigmaOS component: isosize — show length of ISO-9660 filesystem images (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
