@@ -1,6 +1,7 @@
 ## SigmaOS-isosize
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-isosize — Development Plan
 - [isosize_Wiki](isosize_Wiki.md) — SigmaOS-isosize Component Wiki
 
 ## Fleet
